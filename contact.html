@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contact">
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html" class="logo">Lavinashini</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <h2>Contact</h2>
+    <p class="section-intro">Have a question, collaboration idea, or want to connect? Reach out below.</p>
+
+    <div class="contact-container">
+      <!-- Contact Details Panel -->
+      <div class="contact-info-panel">
+        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--text-primary);">Get in Touch</h3>
+        <p style="font-size: 0.95rem; line-height: 1.5; color: var(--text-secondary); margin-bottom: 1rem;">
+          Thanks for visiting my portfolio. If you’d like to talk about my software engineering studies, projects, or creative opportunities, please reach out through any channel below:
+        </p>
+
+        <!-- Email -->
+        <div class="contact-method">
+          <div class="contact-method-icon">✉</div>
+          <div class="contact-method-text">
+            <strong>Email</strong>
+            <a href="mailto:4262001371d@student.unisel.edu.my">4262001371d@student.unisel.edu.my</a>
+          </div>
+        </div>
+
+        <!-- Phone -->
+        <div class="contact-method">
+          <div class="contact-method-icon">📞</div>
+          <div class="contact-method-text">
+            <strong>Phone</strong>
+            <a href="tel:+60123456789">+60 12-345 6789</a>
+          </div>
+        </div>
+
+        <!-- Location -->
+        <div class="contact-method">
+          <div class="contact-method-icon">📍</div>
+          <div class="contact-method-text">
+            <strong>Location</strong>
+            <span>Selangor, Malaysia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Form Panel -->
+      <div>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="btn-group" style="margin-top: 3rem;">
+      <a href="projects.html" class="btn btn-outline">&larr; Back: Projects</a>
+      <a href="index.html" class="btn">Return to Home</a>
+    </div>
+    
+    <div style="text-align: center; margin-top: 1.5rem;">
+      <mark style="display: inline-block; padding: 0.4rem 1rem; font-weight: 600; font-size: 0.9rem; border-radius: 6px;">
+        Look forward to connecting !!
+      </mark>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Lavinashini Ramu. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
